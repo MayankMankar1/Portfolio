@@ -2,214 +2,81 @@
 export const myProjects = [
   {
     id: 1,
-    title: "Hangman game",
+    title: "Revo America",
     description:
-      "A classic Hangman game built with web technologies, where players guess letters to uncover a hidden word within limited attempts.",
+      "Developed and maintained responsive production web pages for Revo America using WordPress, PHP, JavaScript, CSS, and custom HTML.",
     subDescription: [
-      "A classic word-guessing game where players attempt to identify a hidden word by suggesting letters within a limited number of chances. Each incorrect guess adds a part to the hangman figure, increasing the challenge. The game features real-time feedback, dynamic updates, and an engaging user interface. It combines logic, interactivity, and simple design for an enjoyable experience.",
+      "Developed and maintained responsive production web pages for Revo America using WordPress, PHP, JavaScript, CSS, and custom HTML.",
+      "Translated design requirements into responsive user interfaces, implemented interactive frontend components, and optimized layouts across desktop and mobile devices. Contributed to a live customer-facing website with a focus on usability, consistency, and performance.",
     ],
-    href: "",
+    href: "https://revoamerica.com/",
     logo: "",
-    image: "/portfolio/assets/projects/HangMan.png",
+    image: "/portfolio/assets/projects/revo-america.png",
     tags: [
-      {
-        id: 1,
-        name: "HTML5",
-        path: "/portfolio/assets/logos/csharp.svg",
-      },
-      {
-        id: 2,
-        name: "CSS",
-        path: "/portfolio/assets/logos/dotnet.svg",
-      },
-      {
-        id: 3,
-        name: "JavaScript",
-        path: "/portfolio/assets/logos/efcore.png",
-      },
-      {
-        id: 4,
-        name: "TailwindCSS",
-        path: "/portfolio/assets/logos/tailwindcss.svg",
-      },
+      { id: 1, name: "WordPress", path: "" },
+      { id: 2, name: "PHP", path: "" },
+      { id: 3, name: "JavaScript", path: "" },
+      { id: 4, name: "CSS", path: "" },
+      { id: 5, name: "Embedded HTML", path: "" },
     ],
   },
   {
     id: 2,
-    title: "News Aggregator",
+    title: "Macreas",
     description:
-      "Created a web page that fetches and displays news which is Centralized News Collection..",
+      "Built and customized production website experiences for Macreas using WordPress and custom frontend development.",
     subDescription: [
-      "A web-based News Aggregator that fetches and displays articles from multiple sources using APIs. The platform centralizes news in one place, providing real-time updates and push notifications for breaking news. Users can bookmark articles, share content, and stay informed with a dynamic and interactive interface. This project demonstrates seamless integration of APIs and responsive frontend design.",
+      "Built and customized production website experiences for Macreas using WordPress and custom frontend development.",
+      "Implemented responsive layouts, embedded HTML components, JavaScript interactions, and PHP-based functionality to support dynamic content and business requirements. Worked on real-world website features with an emphasis on maintainability, cross-device compatibility, and user experience.",
     ],
-    href: "",
+    href: "https://macraes.com/",
     logo: "",
-    image: "/portfolio/assets/projects/News Aggregator.png",
+    image: "/portfolio/assets/projects/macreas.png",
     tags: [
-      {
-        id: 1,
-        name: "API",
-        path: "/portfolio/assets/logos/auth0.svg",
-      },
-      {
-        id: 2,
-        name: "React",
-        path: "/portfolio/assets/logos/react.svg",
-      },
-      {
-        id: 3,
-        name: "SQLite",
-        path: "/portfolio/assets/logos/sqlite.svg",
-      },
-      {
-        id: 4,
-        name: "TailwindCSS",
-        path: "/portfolio/assets/logos/tailwindcss.svg",
-      },
+      { id: 1, name: "WordPress", path: "" },
+      { id: 2, name: "PHP", path: "" },
+      { id: 3, name: "JavaScript", path: "" },
+      { id: 4, name: "CSS", path: "" },
+      { id: 5, name: "Embedded HTML", path: "" },
     ],
   },
   {
     id: 3,
-    title: "Secure Login System ",
+    title: "ClientLeadsHQ",
     description:
-      "A secure authentication system using Node.js, Express.js, and MongoDB with encrypted credential storage and access control.",
+      "Built and launched a SaaS platform that automates client-lead research and helps freelancers discover and organize potential clients.",
     subDescription: [
-      "A secure login system built with Express.js and MongoDB, featuring user authentication and session management. The system securely stores user credentials in the database with encryption for enhanced protection. It supports registration, login, and logout functionality while ensuring data integrity. This project highlights backend development, database integration, and secure authentication practices.",
+      "Built and launched a SaaS platform that automates client-lead research and helps freelancers discover and organize potential clients.",
+      "Integrated third-party APIs, automated lead collection, authentication, Excel/CSV workflows, and responsive dashboards. Launched publicly with real users using the platform to reduce repetitive manual research.",
     ],
-    href: "",
+    href: "https://clientleadshq.com/",
     logo: "",
-    image: "/portfolio/assets/projects/MongoDb.png",
+    image: "/portfolio/assets/projects/clientleadshq.png",
     tags: [
-      {
-        id: 1,
-        name: "MongoDB",
-        path: "/portfolio/assets/logos/blazor.svg",
-      },
-      {
-        id: 2,
-        name: "Express.js",
-        path: "/portfolio/assets/logos/dotnetcore.svg",
-      },
-      {
-        id: 3,
-        name: "SQLite",
-        path: "/portfolio/assets/logos/sqlite.svg",
-      },
-      {
-        id: 4,
-        name: "TailwindCSS",
-        path: "/portfolio/assets/logos/tailwindcss.svg",
-      },
+      { id: 1, name: "Next.js", path: "" },
+      { id: 2, name: "React", path: "" },
+      { id: 3, name: "Node.js", path: "" },
+      { id: 4, name: "Google Places API", path: "" },
     ],
   },
   {
     id: 4,
-    title: "GIF to Video Converter",
+    title: "Wait & Shoot — Chrome Extension",
     description:
-      "A React-based application that converts GIFs into video formats like MP4 and WebM for easier sharing and optimized performance.",
+      "Built a Chrome extension to automate and simplify repetitive browser-based workflows, with a focus on speed, usability, and reliable background execution.",
     subDescription: [
-      "A web application built with React that allows users to upload GIF files and convert them into lightweight video formats such as MP4 and WebM. The tool improves media efficiency by reducing file size while maintaining quality, making it easier to share content across platforms. It features a simple, responsive interface for quick uploads and conversions. The project demonstrates skills in file handling, API integration, and optimizing media workflows.",
+      "Built a Chrome extension to automate and simplify repetitive browser-based workflows, with a focus on speed, usability, and reliable background execution.",
+      "Designed the extension around real user workflows and optimized interactions to reduce manual steps and improve task completion efficiency.",
     ],
-    href: "",
+    href: "https://chromewebstore.google.com/detail/omlecnobjcelfknokomdhjoecackenbb?utm_source=item-share-cb",
     logo: "",
-    image: "/portfolio/assets/projects/Togif.png",
+    image: "/portfolio/assets/projects/wait-and-shoot.png",
     tags: [
-      {
-        id: 1,
-        name: "HTML5",
-        path: "/portfolio/assets/logos/cplusplus.svg",
-      },
-      {
-        id: 2,
-        name: "React",
-        path: "/portfolio/assets/logos/csharp.svg",
-      },
-      {
-        id: 3,
-        name: "Git",
-        path: "/portfolio/assets/logos/git.svg",
-      },
-      {
-        id: 4,
-        name: "Microsoft",
-        path: "/portfolio/assets/logos/microsoft.svg",
-      },
+      { id: 1, name: "JavaScript", path: "" },
+      { id: 2, name: "React", path: "" },
+      { id: 3, name: "Chrome Extension APIs", path: "" },
     ],
   },
-  // {
-  //   id: 5,
-  //   title: "WordPress Custom Theme",
-  //   description:
-  //     "A fully customizable WordPress theme optimized for performance and SEO.",
-  //   subDescription: [
-  //     "Developed a responsive WordPress theme using HTML5, CSS3, and JavaScript.",
-  //     "Integrated Tailwind CSS for modern styling and UI enhancements.",
-  //     "Optimized SEO and page speed using Vite.js for fast builds.",
-  //     "Implemented custom widgets and plugin compatibility for extended functionality.",
-  //   ],
-  //   href: "",
-  //   logo: "",
-  //   image: "/portfolio/assets/projects/wordpress-theme.jpg",
-  //   tags: [
-  //     {
-  //       id: 1,
-  //       name: "WordPress",
-  //       path: "/portfolio/assets/logos/wordpress.svg",
-  //     },
-  //     {
-  //       id: 2,
-  //       name: "HTML5",
-  //       path: "/portfolio/assets/logos/html5.svg",
-  //     },
-  //     {
-  //       id: 3,
-  //       name: "CSS3",
-  //       path: "/portfolio/assets/logos/css3.svg",
-  //     },
-  //     {
-  //       id: 4,
-  //       name: "Vite.js",
-  //       path: "/portfolio/assets/logos/vitejs.svg",
-  //     },
-  //   ],
-  // },
-  // // {
-  //   id: 6,
-  //   title: "Online Learning Platform",
-  //   description:
-  //     "A web application that allows users to enroll in courses, watch video lectures, and take quizzes.",
-  //   subDescription: [
-  //     "Built using Blazor WebAssembly for a seamless SPA experience.",
-  //     "Implemented video streaming with Azure Media Services.",
-  //     "Added a quiz system with dynamic question generation and real-time grading.",
-  //     "Integrated Stripe API for secure payment processing.",
-  //   ],
-  //   href: "",
-  //   logo: "",
-  //   image: "/portfolio/assets/projects/elearning.jpg",
-  //   tags: [
-  //     {
-  //       id: 1,
-  //       name: "Blazor",
-  //       path: "/portfolio/assets/logos/blazor.svg",
-  //     },
-  //     {
-  //       id: 2,
-  //       name: "Azure",
-  //       path: "/portfolio/assets/logos/azure.svg",
-  //     },
-  //     {
-  //       id: 3,
-  //       name: "Stripe",
-  //       path: "/portfolio/assets/logos/stripe.svg",
-  //     },
-  //     {
-  //       id: 4,
-  //       name: "TailwindCSS",
-  //       path: "/portfolio/assets/logos/tailwindcss.svg",
-  //     },
-  //   ],
-  // },
 ];
 
 export const mySocials = [
@@ -232,28 +99,35 @@ export const mySocials = [
 
 export const experiences = [
   {
-    title: "Software Developer",
-    job: "Intern at Cognifyz",
-    date: "",
+    title: "React Developer – Freelance Collaboration",
+    job: "Freelance Collaboration",
+    date: "Sept 2024 – July 2025",
     contents: [
-      "During my internship at Cognifyz, I completed a variety of full-stack development tasks ranging from building responsive HTML/CSS layouts and implementing complex form validations to creating RESTful APIs and integrating databases. I gained hands-on experience with server-side rendering, dynamic DOM manipulation, and secure user authentication. Additionally, I explored advanced concepts such as external API integration, middleware, and server-side optimization techniques, enhancing both front-end and back-end development skills.",
+      "Collaborated on a full-stack web application using React and Next.js, contributing to production-ready frontend features and application workflows.",
+      "Integrated PostgreSQL-backed APIs with dynamic React interfaces, enabling seamless data flow between the frontend and backend.",
+      "Worked with REST APIs, reusable components, and responsive layouts while gaining hands-on experience with end-to-end web application architecture.",
     ],
   },
   {
-    title: "Back-End Developer",
-    job: "Worked with Freelancer",
-    date: "",
+    title: "Frontend Developer – Axtrics Solutions Pvt. Ltd.",
+    job: "Axtrics Solutions Pvt. Ltd.",
+    date: "Oct 2025 – Feb 2026",
     contents: [
-     "Worked on a full-stack project with a freelancer where I developed a web application using React, Next.js, and MedusaJS. Implemented database integration with PostgreSQL, built dynamic front-end interfaces, and connected them to the back-end for seamless data flow. Gained experience in handling real-world project workflows, API interactions, and e-commerce functionality using MedusaJS. This project strengthened my skills in modern web development and end-to-end application architecture.",
+      "Developed and maintained responsive production websites using React.js, WordPress, HTML, CSS, and PHP, focusing on performance, usability, and cross-device compatibility.",
+      "Translated Figma designs into responsive, pixel-accurate interfaces, maintaining consistency across desktop, tablet, and mobile devices.",
+      "Contributed to real-world client projects, including Revo America, implementing frontend features and optimizing user-facing experiences.",
+      "Collaborated with designers and stakeholders to deliver production-ready interfaces aligned with business and UX requirements.",
     ],
   },
   {
-    title: "Freelance Developer",
+    title: "Software Engineer (Freelance)",
     job: "Self-Employed",
-    date: "2025-Present",
+    date: "Feb 2026 – Present",
     contents: [
-      "Created a personal portfolio using Three.js, React, Vite, and WebAPI to showcase technical expertise.",
-      "Continuously enhancing technical skills and expanding expertise in modern web development and back-end technologies.",
+      "Build and deploy production-ready React.js and Next.js applications, integrating REST APIs, authentication, databases, and third-party services.",
+      "Develop full-stack features using Java-based backend technologies, alongside database integration and API-driven architectures.",
+      "Built and launched a real-world SaaS product from concept to production, handling frontend development, backend integration, deployment, and ongoing improvements.",
+      "Developed Chrome extensions that automate repetitive workflows and improve productivity for real users.",
     ],
   },
 ];
